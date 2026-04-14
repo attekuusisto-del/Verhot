@@ -43,7 +43,7 @@ export function FeaturesSection() {
   const inView = useInView(ref, { once: true, margin: "-80px" });
 
   return (
-    <section id="tuotteet" className="py-20 sm:py-28 bg-white" ref={ref}>
+    <section id="tuotteet" className="py-20 sm:py-28" ref={ref}>
       <div className="container-max section-padding">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

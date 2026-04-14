@@ -36,7 +36,7 @@ export function TestimonialsSection() {
   const inView = useInView(ref, { once: true, margin: "-60px" });
 
   return (
-    <section className="py-20 sm:py-28 bg-charcoal-800 fabric-texture" ref={ref}>
+    <section className="py-20 sm:py-28" ref={ref}>
       <div className="container-max section-padding">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -44,10 +44,10 @@ export function TestimonialsSection() {
           transition={{ duration: 0.5 }}
           className="text-center mb-14"
         >
-          <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-cream-50 mb-3">
+          <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-charcoal-800 mb-3">
             Asiakkaat kertovat
           </h2>
-          <p className="text-cream-300 max-w-lg mx-auto">
+          <p className="text-charcoal-500 max-w-lg mx-auto">
             Yli tuhat tyytyväistä asiakasta – tässä joitakin heidän kokemuksiaan.
           </p>
         </motion.div>
@@ -59,10 +59,10 @@ export function TestimonialsSection() {
               initial={{ opacity: 0, y: 24 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: i * 0.1 }}
-              className="bg-charcoal-700/60 border border-charcoal-600/40 rounded-sm p-6 flex flex-col gap-4"
+              className="bg-white border border-cream-200 rounded-sm p-6 flex flex-col gap-4"
             >
               {/* Quote icon */}
-              <Quote size={20} className="text-forest-400 shrink-0" />
+              <Quote size={20} className="text-charcoal-300 shrink-0" />
 
               {/* Stars */}
               <div className="flex gap-0.5">
@@ -70,18 +70,18 @@ export function TestimonialsSection() {
                   <Star
                     key={j}
                     size={13}
-                    className={j < t.rating ? "text-cream-400 fill-cream-400" : "text-charcoal-500"}
+                    className={j < t.rating ? "text-charcoal-600 fill-charcoal-600" : "text-charcoal-200"}
                   />
                 ))}
               </div>
 
-              <p className="text-sm text-cream-200 leading-relaxed flex-1">
+              <p className="text-sm text-charcoal-600 leading-relaxed flex-1">
                 &ldquo;{t.text}&rdquo;
               </p>
 
               <div>
-                <p className="text-sm font-semibold text-cream-50">{t.name}</p>
-                <p className="text-xs text-cream-400">{t.location}</p>
+                <p className="text-sm font-semibold text-charcoal-800">{t.name}</p>
+                <p className="text-xs text-charcoal-400">{t.location}</p>
               </div>
             </motion.div>
           ))}

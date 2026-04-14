@@ -23,7 +23,7 @@ export function FabricGallerySection() {
   const visible = filter === "all" ? FABRICS : FABRICS.filter((f) => f.pattern === filter);
 
   return (
-    <section id="kankaat" className="py-20 sm:py-28 bg-white" ref={ref}>
+    <section id="kankaat" className="py-20 sm:py-28" ref={ref}>
       <div className="container-max section-padding">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

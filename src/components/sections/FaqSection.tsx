@@ -76,7 +76,7 @@ export function FaqSection() {
   const inView = useInView(ref, { once: true, margin: "-60px" });
 
   return (
-    <section id="ukk" className="py-20 sm:py-28 bg-cream-50" ref={ref}>
+    <section id="ukk" className="py-20 sm:py-28" ref={ref}>
       <div className="container-max section-padding">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           <motion.div

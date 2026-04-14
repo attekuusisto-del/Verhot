@@ -37,7 +37,7 @@ export function HowItWorksSection() {
   const inView = useInView(ref, { once: true, margin: "-60px" });
 
   return (
-    <section id="miten-toimii" className="py-20 sm:py-28 bg-cream-50" ref={ref}>
+    <section id="miten-toimii" className="py-20 sm:py-28" ref={ref}>
       <div className="container-max section-padding">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function KonfiguraattoriPage() {
   return (
-    <div className="min-h-screen bg-cream-50 pt-20 pb-16">
+    <div className="min-h-screen pt-20 pb-16">
       <div className="container-max section-padding">
         <div className="text-center mb-10">
           <h1 className="text-3xl sm:text-4xl font-serif font-semibold text-charcoal-800 mb-3">

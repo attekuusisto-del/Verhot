@@ -15,28 +15,7 @@ const fadeUp = {
 
 export function HeroSection() {
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden bg-cream-100 fabric-texture">
-      {/* Decorative backdrop curtain shapes */}
-      <div aria-hidden className="absolute inset-0 pointer-events-none">
-        <div className="absolute left-0 top-0 bottom-0 w-[18%] bg-gradient-to-r from-charcoal-800/10 to-transparent" />
-        <div className="absolute right-0 top-0 bottom-0 w-[18%] bg-gradient-to-l from-charcoal-800/10 to-transparent" />
-        {/* Curtain fold lines */}
-        {[8, 16, 24].map((x) => (
-          <div
-            key={x}
-            className="absolute top-0 bottom-0 w-px bg-charcoal-800/5"
-            style={{ left: `${x}%` }}
-          />
-        ))}
-        {[76, 84, 92].map((x) => (
-          <div
-            key={x}
-            className="absolute top-0 bottom-0 w-px bg-charcoal-800/5"
-            style={{ left: `${x}%` }}
-          />
-        ))}
-      </div>
-
+    <section className="relative min-h-screen flex items-center overflow-hidden">
       <div className="container-max section-padding relative z-10 pt-24 pb-20">
         <div className="max-w-2xl">
           {/* Badge */}
@@ -57,7 +36,7 @@ export function HeroSection() {
             variants={fadeUp}
             initial="hidden"
             animate="visible"
-            className="text-4xl sm:text-5xl lg:text-6xl font-serif font-semibold text-charcoal-800 leading-[1.1] mb-5"
+            className="text-5xl sm:text-6xl lg:text-7xl font-serif font-semibold text-charcoal-800 leading-[1.1] mb-5"
           >
             Verhot, jotka{" "}
             <span className="italic text-forest-600">luovat tunnelman</span>
@@ -107,7 +86,7 @@ export function HeroSection() {
               ].map((c, i) => (
                 <div
                   key={i}
-                  className={`w-8 h-8 rounded-full border-2 border-cream-100 ${c}`}
+                  className={`w-8 h-8 rounded-full border-2 border-[#F7F3ED] ${c}`}
                 />
               ))}
             </div>

@@ -28,7 +28,7 @@ export function Navbar() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
         scrolled
-          ? "bg-cream-50/95 backdrop-blur-sm shadow-sm"
+          ? "bg-[#F7F3ED]/95 backdrop-blur-sm shadow-sm"
           : "bg-transparent"
       )}
     >
@@ -75,7 +75,7 @@ export function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.2 }}
-            className="md:hidden bg-cream-50 border-t border-cream-200 shadow-lg"
+            className="md:hidden bg-[#F7F3ED] border-t border-cream-200 shadow-lg"
           >
             <ul className="section-padding py-4 flex flex-col gap-4">
               {navLinks.map((l) => (
