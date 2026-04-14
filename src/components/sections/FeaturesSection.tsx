@@ -52,7 +52,7 @@ export function FeaturesSection() {
           className="text-center mb-14"
         >
           <h2 className="text-3xl sm:text-4xl font-serif font-semibold text-charcoal-800 mb-3">
-            Miksi VerhoPiste?
+            Miksi Nordlin?
           </h2>
           <p className="text-charcoal-600 max-w-xl mx-auto">
             Teemme mittatilausverhot helpoksi – suunnittelusta tilaukseen muutamassa minuutissa.

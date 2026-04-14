@@ -2,116 +2,108 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
-import { ArrowRight, Star } from "lucide-react";
-
-const fadeUp = {
-  hidden: { opacity: 0, y: 32 },
-  visible: (i: number) => ({
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.6, delay: i * 0.15, ease: [0.22, 1, 0.36, 1] },
-  }),
-};
+import { ChevronDown } from "lucide-react";
 
 export function HeroSection() {
+  const scrollToNext = () => {
+    const next = document.getElementById("tuotteet");
+    next?.scrollIntoView({ behavior: "smooth" });
+  };
+
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden">
-      <div className="container-max section-padding relative z-10 pt-24 pb-20">
-        <div className="max-w-2xl">
-          {/* Badge */}
-          <motion.div
-            custom={0}
-            variants={fadeUp}
-            initial="hidden"
-            animate="visible"
-            className="inline-flex items-center gap-2 px-3 py-1.5 bg-forest-600/10 border border-forest-600/20 rounded-full text-forest-700 text-xs font-medium mb-6"
-          >
-            <Star size={12} fill="currentColor" />
-            Kotimaiset mittatilausverhot – toimitusaika 2–3 viikkoa
-          </motion.div>
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden" style={{ background: "#FAF8F5" }}>
+      <div className="flex flex-col items-center text-center px-4">
 
-          {/* Headline */}
-          <motion.h1
-            custom={1}
-            variants={fadeUp}
-            initial="hidden"
-            animate="visible"
-            className="text-5xl sm:text-6xl lg:text-7xl font-serif font-semibold text-charcoal-800 leading-[1.1] mb-5"
-          >
-            Verhot, jotka{" "}
-            <span className="italic text-forest-600">luovat tunnelman</span>
-          </motion.h1>
+        {/* Brand name */}
+        <motion.h1
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1.2, ease: "easeOut" }}
+          style={{
+            fontFamily: "var(--font-bodoni), serif",
+            fontWeight: 400,
+            letterSpacing: "0.18em",
+            color: "#1A1A1A",
+            fontSize: "clamp(40px, 8vw, 72px)",
+            marginBottom: "1.5rem",
+            textTransform: "uppercase",
+          }}
+        >
+          NORDLIN
+        </motion.h1>
 
-          {/* Sub */}
-          <motion.p
-            custom={2}
-            variants={fadeUp}
-            initial="hidden"
-            animate="visible"
-            className="text-lg text-charcoal-600 leading-relaxed mb-8 max-w-lg"
-          >
-            Suunnittele täsmälleen sinulle sopivat verhot verkossa. Valitse kangas,
-            syötä mitat – me valmistamme ja toimitamme kotiovellesi.
-          </motion.p>
+        {/* Divider line */}
+        <motion.div
+          initial={{ opacity: 0, scaleX: 0 }}
+          animate={{ opacity: 1, scaleX: 1 }}
+          transition={{ duration: 0.8, delay: 0.4, ease: "easeOut" }}
+          style={{
+            width: 80,
+            height: 1,
+            backgroundColor: "#E5DED4",
+            marginBottom: "1.5rem",
+          }}
+        />
 
-          {/* CTAs */}
-          <motion.div
-            custom={3}
-            variants={fadeUp}
-            initial="hidden"
-            animate="visible"
-            className="flex flex-wrap gap-3"
-          >
-            <Link href="/konfiguraattori" className="btn-primary gap-2">
-              Aloita suunnittelu
-              <ArrowRight size={16} />
-            </Link>
-            <a href="#kankaat" className="btn-secondary gap-2">
-              Katso kankaat
-            </a>
-          </motion.div>
+        {/* Slogan */}
+        <motion.p
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 1, delay: 0.6 }}
+          style={{
+            fontFamily: "var(--font-cormorant), serif",
+            fontWeight: 300,
+            fontStyle: "italic",
+            letterSpacing: "0.06em",
+            color: "#6B6560",
+            fontSize: "clamp(20px, 3vw, 28px)",
+          }}
+        >
+          Ikkunasi, sinun tyylilläsi
+        </motion.p>
 
-          {/* Social proof */}
-          <motion.div
-            custom={4}
-            variants={fadeUp}
-            initial="hidden"
-            animate="visible"
-            className="mt-10 flex items-center gap-4"
+        {/* CTA */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.8, delay: 1.2 }}
+          style={{ marginTop: "3rem" }}
+        >
+          <Link
+            href="/konfiguraattori"
+            className="inline-block transition-colors duration-300"
+            style={{
+              fontFamily: "var(--font-dm-sans), sans-serif",
+              fontSize: 15,
+              letterSpacing: "0.08em",
+              textTransform: "uppercase",
+              backgroundColor: "#1A1A1A",
+              color: "#FAF8F5",
+              padding: "16px 48px",
+              borderRadius: 0,
+            }}
+            onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#8B6F4E")}
+            onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "#1A1A1A")}
           >
-            <div className="flex -space-x-2">
-              {[
-                "bg-cream-300", "bg-charcoal-400", "bg-forest-400",
-                "bg-cream-500", "bg-charcoal-600",
-              ].map((c, i) => (
-                <div
-                  key={i}
-                  className={`w-8 h-8 rounded-full border-2 border-[#F7F3ED] ${c}`}
-                />
-              ))}
-            </div>
-            <div className="text-sm text-charcoal-600">
-              <span className="font-semibold text-charcoal-800">4,9 / 5</span>
-              {" "}· yli 1 200 tyytyväistä asiakasta
-            </div>
-          </motion.div>
-        </div>
+            Suunnittele verhosi
+          </Link>
+        </motion.div>
       </div>
 
       {/* Scroll indicator */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1.4 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 text-charcoal-400"
+      <button
+        onClick={scrollToNext}
+        aria-label="Vieritä alas"
+        className="absolute bottom-10 left-1/2 -translate-x-1/2"
+        style={{ color: "#C4BBB0", background: "none", border: "none", cursor: "pointer" }}
       >
-        <span className="text-xs tracking-widest uppercase">Vierittää</span>
         <motion.div
-          animate={{ y: [0, 6, 0] }}
-          transition={{ repeat: Infinity, duration: 1.4, ease: "easeInOut" }}
-          className="w-px h-8 bg-charcoal-300"
-        />
-      </motion.div>
+          animate={{ y: [0, 8, 0] }}
+          transition={{ repeat: Infinity, duration: 2, ease: "easeInOut" }}
+        >
+          <ChevronDown size={24} strokeWidth={1.5} />
+        </motion.div>
+      </button>
     </section>
   );
 }

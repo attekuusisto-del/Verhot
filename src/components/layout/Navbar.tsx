@@ -34,8 +34,12 @@ export function Navbar() {
     >
       <nav className="container-max section-padding flex items-center justify-between h-16 sm:h-20">
         {/* Logo */}
-        <Link href="/" className="font-serif text-xl sm:text-2xl font-semibold text-charcoal-800 tracking-tight">
-          Verho<span className="text-forest-600">Piste</span>
+        <Link
+          href="/"
+          className="text-charcoal-800 tracking-[0.18em] font-normal"
+          style={{ fontFamily: "var(--font-bodoni), serif", fontSize: "clamp(22px, 3vw, 28px)" }}
+        >
+          NORDLIN
         </Link>
 
         {/* Desktop links */}

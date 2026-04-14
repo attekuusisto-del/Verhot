@@ -89,8 +89,8 @@ export function FaqSection() {
             </h2>
             <p className="text-charcoal-600 text-sm leading-relaxed">
               Etkö löydä vastausta? Ota yhteyttä:{" "}
-              <a href="mailto:tilaukset@verhopiste.fi" className="text-forest-600 underline underline-offset-2">
-                tilaukset@verhopiste.fi
+              <a href="mailto:tilaukset@nordlin.fi" className="text-forest-600 underline underline-offset-2">
+                tilaukset@nordlin.fi
               </a>
             </p>
           </motion.div>

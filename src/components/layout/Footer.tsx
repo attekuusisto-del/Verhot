@@ -10,8 +10,11 @@ export function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand */}
           <div className="lg:col-span-1">
-            <p className="font-serif text-2xl font-semibold text-cream-50 mb-3">
-              Verho<span className="text-forest-400">Piste</span>
+            <p
+              className="text-cream-50 tracking-[0.18em] font-normal mb-3"
+              style={{ fontFamily: "var(--font-bodoni), serif", fontSize: "20px" }}
+            >
+              NORDLIN
             </p>
             <p className="text-sm text-cream-300 leading-relaxed">
               Kauniit mittatilausverhot suoraan kotiisi. Kotimainen laatu, nopea toimitus.
@@ -61,8 +64,8 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <Mail size={15} className="shrink-0 text-forest-400" />
-                <a href="mailto:tilaukset@verhopiste.fi" className="hover:text-cream-50 transition-colors">
-                  tilaukset@verhopiste.fi
+                <a href="mailto:tilaukset@nordlin.fi" className="hover:text-cream-50 transition-colors">
+                  tilaukset@nordlin.fi
                 </a>
               </li>
             </ul>
@@ -88,7 +91,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-charcoal-700 mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream-400">
-          <p>© {new Date().getFullYear()} VerhoPiste. Kaikki oikeudet pidätetään.</p>
+          <p>© {new Date().getFullYear()} Nordlin. Kaikki oikeudet pidätetään.</p>
           <div className="flex gap-4">
             <a href="#" className="hover:text-cream-200 transition-colors">Tietosuoja</a>
             <a href="#" className="hover:text-cream-200 transition-colors">Käyttöehdot</a>
